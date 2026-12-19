@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Head in profile with two electrode pads on the scalp and a session timer">
+<style>
+.ep-all{animation:ep-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.ep-ring{animation:ep-ring 3s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.ep-hand{animation:ep-hand 6s linear infinite;transform-box:view-box;transform-origin:166px 40px}
+.ep-prog{stroke-dasharray:100;animation:ep-prog 6s linear infinite}
+.ep-shadow{animation:ep-shadow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ep-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes ep-ring{0%{transform:scale(1);opacity:.75}80%,100%{transform:scale(1.7);opacity:0}}
+@keyframes ep-hand{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes ep-prog{0%{stroke-dashoffset:100}85%,100%{stroke-dashoffset:0}}
+@keyframes ep-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.85);opacity:.2}}
+</style>
+<ellipse class="ep-shadow" cx="100" cy="182" rx="62" ry="7" fill="#000"/>
+<g class="ep-all">
+  <!-- head profile, facing right -->
+  <path d="M74 172V150C56 140 44 120 44 98C44 64 70 42 102 42C134 42 152 64 152 90V96L162 114C164 118 162 121 158 121H152V134C152 142 146 146 138 145L124 143V172Z" fill="#faf4e6"/>
+  <path d="M74 160h50v12H74z" fill="#e6dcc6"/>
+  <ellipse cx="98" cy="104" rx="7" ry="10" fill="#e6dcc6"/>
+  <path d="M132 98q6 5 12 0" fill="none" stroke="#2e4668" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- headband -->
+  <path d="M50 68A56 56 0 0 1 126 48" fill="none" stroke="#2e4668" stroke-width="5" stroke-linecap="round"/>
+  <!-- pulse rings -->
+  <circle class="ep-ring" cx="127" cy="46" r="19" fill="none" stroke="#ff7848" stroke-width="3"/>
+  <circle class="ep-ring" cx="49" cy="67" r="19" fill="none" stroke="#50c8be" stroke-width="3" style="animation-delay:1.5s"/>
+  <!-- electrode pads -->
+  <rect x="-16" y="-7" width="32" height="14" rx="6" fill="#ff7848" transform="translate(127 46) rotate(30)"/>
+  <rect x="-16" y="-7" width="32" height="14" rx="6" fill="#50c8be" transform="translate(49 67) rotate(-60)"/>
+  <!-- session timer -->
+  <circle cx="166" cy="40" r="21" fill="#ffc45c"/>
+  <circle cx="166" cy="40" r="15" fill="#faf4e6"/>
+  <circle class="ep-prog" pathLength="100" cx="166" cy="40" r="11" fill="none" stroke="#50c8be" stroke-width="4" transform="rotate(-90 166 40)" opacity=".75"/>
+  <rect class="ep-hand" x="164.5" y="29" width="3" height="12" rx="1.5" fill="#2e4668"/>
+  <circle cx="166" cy="40" r="3" fill="#2e4668"/>
+</g>
+</svg>

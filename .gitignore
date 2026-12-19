@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# build.py working output (per-project, not part of the repo)
+audio/
+project/
+narration.wav
+mix.mp3
+*.mp4
+*.jpg
+*.jpeg
+*.poster.jpg

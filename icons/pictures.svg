@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Pictures">
+<defs>
+  <linearGradient id="pic-sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2e4668"/><stop offset=".7" stop-color="#ff7848" stop-opacity=".75"/><stop offset="1" stop-color="#ffc45c"/>
+  </linearGradient>
+  <clipPath id="pic-clip"><rect x="40" y="46" width="120" height="104" rx="3"/></clipPath>
+</defs>
+<style>
+.pc-all{animation:pc-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.pc-sun{animation:pc-rise 6s ease-in-out infinite}
+.pc-rays{animation:pc-spin 12s linear infinite;transform-box:fill-box;transform-origin:center}
+.pc-glow{animation:pc-glow 6s ease-in-out infinite}
+.pc-cloud{animation:pc-drift 9s linear infinite}
+@keyframes pc-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+@keyframes pc-rise{0%{transform:translateY(54px)}45%,80%{transform:translateY(0)}100%{transform:translateY(54px)}}
+@keyframes pc-spin{to{transform:rotate(360deg)}}
+@keyframes pc-glow{0%,100%{opacity:.25}50%{opacity:.75}}
+@keyframes pc-drift{from{transform:translateX(-70px)}to{transform:translateX(110px)}}
+</style>
+<ellipse cx="100" cy="184" rx="66" ry="6" fill="#000" opacity=".3"/>
+<g class="pc-all">
+  <rect x="26" y="32" width="148" height="132" rx="8" fill="#ffc45c"/>
+  <rect x="32" y="38" width="136" height="120" rx="5" fill="#c98f2e"/>
+  <rect x="40" y="46" width="120" height="104" rx="3" fill="url(#pic-sky)"/>
+  <g clip-path="url(#pic-clip)">
+    <rect class="pc-glow" x="40" y="46" width="120" height="104" fill="#ffc45c"/>
+    <g class="pc-sun">
+      <g class="pc-rays" stroke="#ffc45c" stroke-width="4" stroke-linecap="round">
+        <path d="M124 52v-8M124 100v8M100 76h-8M148 76h8M107 59l-6-6M141 93l6 6M141 59l6-6M107 93l-6 6"/>
+      </g>
+      <circle cx="124" cy="76" r="16" fill="#faf4e6"/>
+      <circle cx="124" cy="76" r="12" fill="#ffc45c"/>
+    </g>
+    <g class="pc-cloud" fill="#faf4e6" opacity=".85">
+      <ellipse cx="70" cy="66" rx="16" ry="6"/><ellipse cx="78" cy="61" rx="9" ry="6"/>
+    </g>
+    <path d="M30 150L78 92l24 28 18-18 50 48z" fill="#2a8f88"/>
+    <path d="M78 92l-12 14 6 4 6-6 7 6 6-4z" fill="#faf4e6"/>
+    <path d="M94 150l40-44 40 44z" fill="#50c8be"/>
+    <path d="M134 106l-10 11 5 3 5-5 5 5 5-3z" fill="#faf4e6"/>
+    <rect x="40" y="140" width="120" height="10" fill="#1e3354" opacity=".6"/>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Balance scale with medicine and an electrode pad side by side, and a path leading forward">
+<style>
+.tb-all{animation:tb-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.tb-beam{animation:tb-beam 6s ease-in-out infinite;transform-box:view-box;transform-origin:100px 62px}
+.tb-panl{animation:tb-panl 6s ease-in-out infinite;transform-box:view-box}
+.tb-panr{animation:tb-panr 6s ease-in-out infinite;transform-box:view-box}
+.tb-path{stroke-dasharray:6 10;animation:tb-path 2s linear infinite}
+.tb-arrow{animation:tb-arrow 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.tb-shadow{animation:tb-shadow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tb-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes tb-beam{0%,100%{transform:rotate(-3deg)}35%{transform:rotate(2.5deg)}60%,85%{transform:rotate(0)}}
+@keyframes tb-panl{0%,100%{transform:translateY(3.1px)}35%{transform:translateY(-2.6px)}60%,85%{transform:translateY(0)}}
+@keyframes tb-panr{0%,100%{transform:translateY(-3.1px)}35%{transform:translateY(2.6px)}60%,85%{transform:translateY(0)}}
+@keyframes tb-path{from{stroke-dashoffset:0}to{stroke-dashoffset:-32}}
+@keyframes tb-arrow{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@keyframes tb-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.85);opacity:.2}}
+</style>
+<ellipse class="tb-shadow" cx="100" cy="188" rx="64" ry="6" fill="#000"/>
+<g class="tb-all">
+  <!-- forward path -->
+  <path class="tb-path" d="M30 172H146" fill="none" stroke="#50c8be" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <path class="tb-arrow" d="M152 163L164 172L152 181" fill="none" stroke="#50c8be" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- stand -->
+  <rect x="96" y="62" width="8" height="90" rx="3" fill="#e0a744"/>
+  <path d="M70 160H130L122 148H78Z" fill="#c98f2e"/>
+  <!-- left pan: standard medicine -->
+  <g class="tb-panl">
+    <path d="M42 62L24 104M42 62L60 104" stroke="#e6dcc6" stroke-width="2.5" stroke-linecap="round"/>
+    <g transform="translate(42 96) rotate(-12)">
+      <rect x="-17" y="-7" width="34" height="14" rx="7" fill="#faf4e6"/>
+      <path d="M0-7H-10A7 7 0 0 0-10 7H0Z" fill="#50c8be"/>
+    </g>
+    <path d="M18 104H66C64 116 54 121 42 121S20 116 18 104Z" fill="#ffc45c"/>
+  </g>
+  <!-- right pan: tDCS add-on -->
+  <g class="tb-panr">
+    <path d="M158 62L140 104M158 62L176 104" stroke="#e6dcc6" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="144" y="89" width="28" height="15" rx="6" fill="#ff7848"/>
+    <circle cx="158" cy="96.5" r="3.5" fill="#ffd98f"/>
+    <path d="M134 104H182C180 116 170 121 158 121S136 116 134 104Z" fill="#ffc45c"/>
+  </g>
+  <!-- beam -->
+  <g class="tb-beam">
+    <rect x="36" y="59" width="128" height="6" rx="3" fill="#ffc45c"/>
+    <circle cx="42" cy="62" r="4" fill="#c98f2e"/>
+    <circle cx="158" cy="62" r="4" fill="#c98f2e"/>
+  </g>
+  <circle cx="100" cy="60" r="9" fill="#ffc45c"/>
+  <circle cx="100" cy="60" r="4" fill="#ffd98f"/>
+</g>
+</svg>

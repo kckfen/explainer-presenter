@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Protective shield with a tick, side effects mild and minor">
+<style>
+.ss-all{animation:ss-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.ss-glow{animation:ss-glow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.ss-tick{stroke-dasharray:100;animation:ss-tick 5s ease-in-out infinite}
+.ss-dot{animation:ss-dot 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.ss-shadow{animation:ss-shadow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ss-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes ss-glow{0%,100%{transform:scale(.92);opacity:.18}50%{transform:scale(1.06);opacity:.4}}
+@keyframes ss-tick{0%,12%{stroke-dashoffset:100}40%,82%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:100}}
+@keyframes ss-dot{0%{transform:translateY(8px) scale(.6);opacity:0}30%{opacity:.9}70%{opacity:.6}100%{transform:translateY(-16px) scale(1);opacity:0}}
+@keyframes ss-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.85);opacity:.2}}
+</style>
+<ellipse class="ss-shadow" cx="100" cy="182" rx="56" ry="7" fill="#000"/>
+<g class="ss-all">
+  <circle class="ss-glow" cx="100" cy="100" r="76" fill="#50c8be"/>
+  <!-- shield -->
+  <path d="M100 26L160 48V96C160 134 134 158 100 172C66 158 40 134 40 96V48Z" fill="#ffc45c"/>
+  <path d="M100 38L150 56V96C150 128 128 148 100 160C72 148 50 128 50 96V56Z" fill="#50c8be"/>
+  <path d="M100 38L150 56V96C150 128 128 148 100 160Z" fill="#2e4668" opacity=".18"/>
+  <!-- tick -->
+  <path class="ss-tick" pathLength="100" d="M74 100L93 119L127 83" fill="none" stroke="#faf4e6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- small, mild dots -->
+  <circle class="ss-dot" cx="170" cy="64" r="4" fill="#ffd98f"/>
+  <circle class="ss-dot" cx="30" cy="78" r="3" fill="#ffd98f" style="animation-delay:2s"/>
+</g>
+</svg>

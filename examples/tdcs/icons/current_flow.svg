@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Weak steady current flowing between two electrode pads">
+<style>
+.cf-all{animation:cf-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.cf-arc{stroke-dasharray:3 9;animation:cf-flow 1.6s linear infinite}
+.cf-wire{stroke-dasharray:2 7;animation:cf-flow 2.4s linear infinite}
+.cf-glowa{animation:cf-glow 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.cf-glowc{animation:cf-glow 3s ease-in-out infinite 1.5s;transform-box:fill-box;transform-origin:center}
+.cf-led{animation:cf-led 3s ease-in-out infinite}
+.cf-shadow{animation:cf-shadow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes cf-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes cf-flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-24}}
+@keyframes cf-glow{0%,100%{transform:scale(.88);opacity:.25}50%{transform:scale(1.08);opacity:.55}}
+@keyframes cf-led{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes cf-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.85);opacity:.2}}
+</style>
+<ellipse class="cf-shadow" cx="100" cy="182" rx="70" ry="7" fill="#000"/>
+<g class="cf-all">
+  <!-- stimulator -->
+  <rect x="72" y="34" width="56" height="30" rx="8" fill="#e6dcc6"/>
+  <rect x="80" y="42" width="26" height="14" rx="4" fill="#2e4668"/>
+  <circle class="cf-led" cx="117" cy="49" r="5" fill="#ffc45c"/>
+  <!-- wires -->
+  <path d="M74 56C56 60 50 76 50 96" fill="none" stroke="#c98f2e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M126 56C144 60 150 76 150 96" fill="none" stroke="#2e4668" stroke-width="4" stroke-linecap="round"/>
+  <path class="cf-wire" d="M74 56C56 60 50 76 50 96" fill="none" stroke="#ffd98f" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="cf-wire" d="M150 96C150 76 144 60 126 56" fill="none" stroke="#50c8be" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- current arc between pads -->
+  <path class="cf-arc" d="M66 140C82 172 118 172 134 140" fill="none" stroke="#ffd98f" stroke-width="5" stroke-linecap="round"/>
+  <!-- anode (warm) -->
+  <circle class="cf-glowa" cx="50" cy="120" r="34" fill="#ff7848"/>
+  <rect x="28" y="98" width="44" height="44" rx="12" fill="#ff7848"/>
+  <circle cx="50" cy="120" r="11" fill="#ffc45c"/>
+  <circle cx="46" cy="116" r="4" fill="#faf4e6" opacity=".8"/>
+  <!-- cathode (cool) -->
+  <circle class="cf-glowc" cx="150" cy="120" r="34" fill="#50c8be"/>
+  <rect x="128" y="98" width="44" height="44" rx="12" fill="#50c8be"/>
+  <circle cx="150" cy="120" r="11" fill="#2e4668"/>
+  <circle cx="150" cy="120" r="5" fill="#faf4e6" opacity=".55"/>
+</g>
+</svg>

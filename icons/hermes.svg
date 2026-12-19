@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Hermes">
+<style>
+.hm-all{animation:hm-float 4s ease-in-out infinite}
+.hm-line{stroke-dasharray:100;stroke-dashoffset:100;animation:hm-draw 6s ease-in-out infinite}
+.hm-l2{animation-delay:.5s}.hm-l3{animation-delay:1s}
+.hm-node{animation:hm-pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.hm-ring{animation:hm-ring 2s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.hm-d2{animation-delay:.66s}.hm-d3{animation-delay:1.33s}
+.hm-pkt{animation:hm-pkt 3s linear infinite}
+@keyframes hm-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes hm-draw{0%{stroke-dashoffset:100}25%,80%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:-100}}
+@keyframes hm-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+@keyframes hm-ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(2.1);opacity:0}}
+@keyframes hm-pkt{0%{transform:translate(0,0)}33%{transform:translate(-56px,96px)}66%{transform:translate(56px,96px)}100%{transform:translate(0,0)}}
+</style>
+<ellipse cx="100" cy="188" rx="64" ry="6" fill="#000" opacity=".3"/>
+<g class="hm-all">
+  <circle cx="100" cy="104" r="78" fill="#1e3354" opacity=".6"/>
+  <path d="M100 42L44 138L156 138Z" fill="#50c8be" opacity=".08"/>
+  <g fill="none" stroke-width="7" stroke-linecap="round">
+    <path class="hm-line" pathLength="100" d="M100 42L44 138" stroke="#faf4e6"/>
+    <path class="hm-line hm-l2" pathLength="100" d="M44 138L156 138" stroke="#faf4e6"/>
+    <path class="hm-line hm-l3" pathLength="100" d="M156 138L100 42" stroke="#faf4e6"/>
+  </g>
+  <circle class="hm-pkt" cx="100" cy="42" r="5" fill="#ffc45c"/>
+  <circle class="hm-ring" cx="100" cy="42" r="16" fill="none" stroke="#ffc45c" stroke-width="3"/>
+  <circle class="hm-ring hm-d2" cx="44" cy="138" r="16" fill="none" stroke="#50c8be" stroke-width="3"/>
+  <circle class="hm-ring hm-d3" cx="156" cy="138" r="16" fill="none" stroke="#ff7848" stroke-width="3"/>
+  <circle class="hm-node" cx="100" cy="42" r="16" fill="#ffc45c" stroke="#0e1a33" stroke-width="4"/>
+  <circle class="hm-node hm-d2" cx="44" cy="138" r="16" fill="#50c8be" stroke="#0e1a33" stroke-width="4"/>
+  <circle class="hm-node hm-d3" cx="156" cy="138" r="16" fill="#ff7848" stroke="#0e1a33" stroke-width="4"/>
+  <circle cx="100" cy="42" r="5" fill="#faf4e6"/>
+  <circle cx="44" cy="138" r="5" fill="#faf4e6"/>
+  <circle cx="156" cy="138" r="5" fill="#faf4e6"/>
+</g>
+</svg>

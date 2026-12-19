@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Comparison chart: clear benefit over sham on one side, mixed results on the other">
+<style>
+.ec-all{animation:ec-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.ec-win{animation:ec-win 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.ec-mix{animation:ec-mix 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.ec-spark{animation:ec-spark 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.ec-shadow{animation:ec-shadow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ec-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes ec-win{0%,6%{transform:scaleY(.3)}36%,82%{transform:scaleY(1)}98%,100%{transform:scaleY(.3)}}
+@keyframes ec-mix{0%,100%{transform:scaleY(.8)}20%{transform:scaleY(1.2)}38%{transform:scaleY(.85)}55%{transform:scaleY(1.1)}72%{transform:scaleY(.75)}86%{transform:scaleY(1.05)}}
+@keyframes ec-spark{0%,34%{transform:scale(0);opacity:0}44%{transform:scale(1.25);opacity:1}52%,80%{transform:scale(1);opacity:1}92%,100%{transform:scale(0);opacity:0}}
+@keyframes ec-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.85);opacity:.2}}
+</style>
+<ellipse class="ec-shadow" cx="100" cy="182" rx="70" ry="7" fill="#000"/>
+<g class="ec-all">
+  <rect x="22" y="34" width="156" height="130" rx="14" fill="#faf4e6"/>
+  <rect x="22" y="34" width="156" height="10" rx="5" fill="#ffd98f"/>
+  <!-- divider between groups -->
+  <path d="M100 58V146" stroke="#e6dcc6" stroke-width="3" stroke-dasharray="4 6" stroke-linecap="round"/>
+  <!-- left group: active clearly beats sham -->
+  <rect x="36" y="110" width="24" height="36" rx="4" fill="#2e4668" opacity=".45"/>
+  <rect class="ec-win" x="64" y="64" width="24" height="82" rx="4" fill="#50c8be"/>
+  <circle class="ec-spark" cx="76" cy="52" r="6" fill="#ff7848"/>
+  <!-- right group: mixed signal -->
+  <rect x="112" y="100" width="24" height="46" rx="4" fill="#2e4668" opacity=".45"/>
+  <rect class="ec-mix" x="140" y="96" width="24" height="50" rx="4" fill="#ffc45c"/>
+  <path d="M152 74V120M146 74h12M146 120h12" fill="none" stroke="#c98f2e" stroke-width="3" stroke-linecap="round"/>
+  <!-- baseline -->
+  <rect x="30" y="145" width="140" height="4" rx="2" fill="#2e4668"/>
+</g>
+</svg>

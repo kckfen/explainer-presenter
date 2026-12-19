@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Machines">
+<style>
+.mc-all{animation:mc-float 4s ease-in-out infinite}
+.mc-needle{animation:mc-swing 6s ease-in-out infinite;transform-box:view-box;transform-origin:100px 112px}
+.mc-temp{animation:mc-temp 6s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}
+.mc-led{animation:mc-led 1.2s ease-in-out infinite}
+@keyframes mc-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes mc-swing{0%{transform:rotate(-70deg)}20%{transform:rotate(-10deg)}30%{transform:rotate(-22deg)}55%{transform:rotate(55deg)}62%{transform:rotate(44deg)}80%{transform:rotate(10deg)}100%{transform:rotate(-70deg)}}
+@keyframes mc-temp{0%{transform:scaleX(.25)}20%{transform:scaleX(.5)}55%{transform:scaleX(.92)}80%{transform:scaleX(.6)}100%{transform:scaleX(.25)}}
+@keyframes mc-led{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<ellipse cx="100" cy="186" rx="70" ry="6" fill="#000" opacity=".3"/>
+<g class="mc-all">
+  <rect x="20" y="22" width="160" height="156" rx="20" fill="#1e3354" stroke="#2e4668" stroke-width="4"/>
+  <circle class="mc-led" cx="160" cy="40" r="5" fill="#50c8be"/>
+  <path d="M34 112A66 66 0 0 1 67 54.8" fill="none" stroke="#50c8be" stroke-width="14"/>
+  <path d="M67 54.8A66 66 0 0 1 133 54.8" fill="none" stroke="#ffc45c" stroke-width="14"/>
+  <path d="M133 54.8A66 66 0 0 1 166 112" fill="none" stroke="#ff7848" stroke-width="14"/>
+  <path d="M46 112A54 54 0 0 1 154 112" fill="none" stroke="#faf4e6" stroke-width="6" stroke-dasharray="2 19.2" opacity=".8"/>
+  <g class="mc-needle">
+    <path d="M100 52l5 60h-10z" fill="#faf4e6"/>
+    <path d="M100 52l2.5 30h-5z" fill="#ff7848"/>
+  </g>
+  <circle cx="100" cy="112" r="11" fill="#ffc45c" stroke="#0e1a33" stroke-width="4"/>
+  <g>
+    <circle cx="44" cy="150" r="9" fill="#ff7848"/>
+    <rect x="40" y="128" width="8" height="20" rx="4" fill="#ff7848"/>
+    <rect x="58" y="144" width="104" height="12" rx="6" fill="#0e1a33"/>
+    <rect class="mc-temp" x="60" y="146" width="100" height="8" rx="4" fill="#ff7848"/>
+    <rect x="60" y="146" width="40" height="8" rx="4" fill="#50c8be" opacity=".7"/>
+  </g>
+</g>
+</svg>

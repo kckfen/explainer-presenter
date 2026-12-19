@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Files">
+<style>
+.fi-all{animation:fi-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.fi-sheet{animation:fi-slide 5s ease-in-out infinite;transform-box:view-box;transform-origin:100px 150px}
+.fi-sheet2{animation:fi-slide2 5s ease-in-out infinite;transform-box:view-box;transform-origin:100px 150px}
+.fi-line{animation:fi-line 5s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}
+.fi-shadow{animation:fi-shadow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fi-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes fi-slide{0%,12%{transform:translateY(30px) rotate(0)}40%,70%{transform:translateY(-34px) rotate(-5deg)}92%,100%{transform:translateY(30px) rotate(0)}}
+@keyframes fi-slide2{0%,20%{transform:translateY(30px)}48%,66%{transform:translateY(-12px) rotate(4deg)}90%,100%{transform:translateY(30px)}}
+@keyframes fi-line{0%,30%{transform:scaleX(0)}50%,72%{transform:scaleX(1)}88%,100%{transform:scaleX(0)}}
+@keyframes fi-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.85);opacity:.2}}
+</style>
+<ellipse class="fi-shadow" cx="100" cy="182" rx="66" ry="7" fill="#000"/>
+<g class="fi-all">
+  <path d="M28 62a8 8 0 0 1 8-8h38a8 8 0 0 1 6.4 3.2L88 68h76a8 8 0 0 1 8 8v86a8 8 0 0 1-8 8H36a8 8 0 0 1-8-8z" fill="#c98f2e"/>
+  <path d="M28 62a8 8 0 0 1 8-8h38a8 8 0 0 1 6.4 3.2L88 68H28z" fill="#e0a744"/>
+  <g class="fi-sheet2">
+    <rect x="58" y="64" width="92" height="96" rx="4" fill="#e6dcc6"/>
+    <rect x="68" y="78" width="60" height="5" rx="2.5" fill="#50c8be" opacity=".7"/>
+  </g>
+  <g class="fi-sheet">
+    <rect x="48" y="60" width="96" height="104" rx="4" fill="#faf4e6"/>
+    <path d="M124 60h20v20z" fill="#e6dcc6"/>
+    <rect x="58" y="72" width="44" height="7" rx="3.5" fill="#ff7848"/>
+    <rect class="fi-line" x="58" y="88" width="72" height="5" rx="2.5" fill="#2e4668"/>
+    <rect class="fi-line" x="58" y="99" width="64" height="5" rx="2.5" fill="#2e4668" style="animation-delay:.15s"/>
+    <rect class="fi-line" x="58" y="110" width="70" height="5" rx="2.5" fill="#2e4668" style="animation-delay:.3s"/>
+    <rect class="fi-line" x="58" y="121" width="48" height="5" rx="2.5" fill="#50c8be" style="animation-delay:.45s"/>
+  </g>
+  <path d="M22 96a8 8 0 0 1 8-8h140a8 8 0 0 1 7.9 9.3l-10.6 65A8 8 0 0 1 159.4 170H40.6a8 8 0 0 1-7.9-6.7l-10.6-65z" fill="#ffc45c"/>
+  <path d="M30 88h140a8 8 0 0 1 7.6 5.5H22.4A8 8 0 0 1 30 88z" fill="#ffd98f"/>
+  <rect x="84" y="118" width="32" height="10" rx="5" fill="#c98f2e" opacity=".55"/>
+</g>
+</svg>

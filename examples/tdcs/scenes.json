@@ -1,0 +1,66 @@
+{
+  "title": "tDCS for Depression and Schizophrenia",
+  "subtitle": "Ministry of Health Malaysia, MaHTAS Mini-HTA, 02/2024",
+  "scenes": [
+    {
+      "title": "Why this review",
+      "bullets": [
+        "Depression: 8 to 12% of Malaysians",
+        "Many patients do not respond well",
+        "Need for new options"
+      ],
+      "narration": "Mental health problems are a growing concern in Malaysia. Depression affects about eight to twelve percent of adults, and many patients do not respond well to medicine or therapy. This review asks whether a gentle brain stimulation method, called tDCS, is worth using in our health facilities.",
+      "icon": "context_malaysia"
+    },
+    {
+      "title": "What tDCS is",
+      "bullets": [
+        "Weak, constant current",
+        "About 1 to 2 mA",
+        "Electrodes on the scalp"
+      ],
+      "narration": "tDCS passes a weak, steady electric current through electrodes placed on the scalp. The anode, the positive electrode, tends to raise activity in the brain area under it. The cathode, the negative electrode, tends to lower it. The method is non-invasive.",
+      "icon": "current_flow"
+    },
+    {
+      "title": "How it is given",
+      "bullets": [
+        "Depression: left DLPFC, F3",
+        "Schizophrenia: right DLPFC, F4",
+        "Daily, 20 to 40 minutes"
+      ],
+      "narration": "For depression, the anode is usually placed over the left prefrontal cortex. For schizophrenia, it is usually placed over the right. A typical course is daily sessions of twenty to forty minutes, over five to fifteen days, so regular clinic visits are needed.",
+      "icon": "electrode_placement"
+    },
+    {
+      "title": "What the evidence shows",
+      "bullets": [
+        "20 studies included",
+        "Depression: better than sham",
+        "Schizophrenia: mixed results"
+      ],
+      "narration": "The review included twenty studies, from systematic reviews, meta-analyses and randomised trials. For depression, tDCS did better than a sham treatment on symptoms and response rates. For schizophrenia, some gains were seen, but they were short-term and the results were mixed.",
+      "icon": "evidence_chart"
+    },
+    {
+      "title": "Is it safe?",
+      "bullets": [
+        "No serious adverse events",
+        "Similar dropouts to sham",
+        "Mild itching or tingling"
+      ],
+      "narration": "Across the studies, tDCS appears safe and well tolerated for both conditions. Dropout rates and serious adverse events did not differ from sham. The side effects reported were mild, such as itching, tingling and local discomfort.",
+      "icon": "safety_shield"
+    },
+    {
+      "title": "The takeaway",
+      "bullets": [
+        "Promising for depression",
+        "Best as an add-on to medicine",
+        "More research before wider use"
+      ],
+      "narration": "In conclusion, tDCS shows promise for depression, particularly as an add-on to medicine. Its benefit may not exceed traditional antidepressants on its own. For schizophrenia, the evidence is not yet clear. The report says more research, and supervision by trained psychiatrists, is needed before wider clinical use.",
+      "icon": "takeaway_balance"
+    }
+  ]
+}

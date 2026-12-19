@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Rising share of people affected by mental illness">
+<style>
+.cm-all{animation:cm-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.cm-bar{animation:cm-grow 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.cm-trend{stroke-dasharray:100;animation:cm-trend 5s ease-in-out infinite}
+.cm-tint{animation:cm-tint 5s ease-in-out infinite}
+.cm-shadow{animation:cm-shadow 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes cm-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes cm-grow{0%,8%{transform:scaleY(.15)}38%,78%{transform:scaleY(1)}96%,100%{transform:scaleY(.15)}}
+@keyframes cm-trend{0%,30%{stroke-dashoffset:100}55%,78%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:100}}
+@keyframes cm-tint{0%,40%{opacity:0}58%,80%{opacity:1}95%,100%{opacity:0}}
+@keyframes cm-shadow{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.85);opacity:.2}}
+</style>
+<ellipse class="cm-shadow" cx="100" cy="182" rx="70" ry="7" fill="#000"/>
+<g class="cm-all">
+  <!-- people cluster -->
+  <circle cx="36" cy="114" r="10" fill="#e6dcc6"/>
+  <path d="M18 160c0-17 8-27 18-27s18 10 18 27z" fill="#e6dcc6"/>
+  <g class="cm-tint">
+    <circle cx="36" cy="114" r="10" fill="#50c8be"/>
+    <path d="M18 160c0-17 8-27 18-27s18 10 18 27z" fill="#50c8be"/>
+  </g>
+  <circle cx="80" cy="114" r="10" fill="#50c8be"/>
+  <path d="M62 160c0-17 8-27 18-27s18 10 18 27z" fill="#50c8be"/>
+  <circle cx="58" cy="106" r="13" fill="#faf4e6"/>
+  <path d="M34 160c0-22 10-34 24-34s24 12 24 34z" fill="#faf4e6"/>
+  <!-- rising bars -->
+  <rect class="cm-bar" x="100" y="126" width="22" height="34" rx="4" fill="#c98f2e"/>
+  <rect class="cm-bar" x="128" y="102" width="22" height="58" rx="4" fill="#e0a744" style="animation-delay:.2s"/>
+  <rect class="cm-bar" x="156" y="72" width="22" height="88" rx="4" fill="#ff7848" style="animation-delay:.4s"/>
+  <!-- trend arrow -->
+  <path class="cm-trend" pathLength="100" d="M104 112L134 88L160 56" fill="none" stroke="#ffd98f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- baseline -->
+  <rect x="14" y="158" width="168" height="5" rx="2.5" fill="#ffc45c"/>
+</g>
+</svg>

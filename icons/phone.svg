@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Phone">
+<style>
+.ph-all{animation:ph-float 4s ease-in-out infinite;transform-box:view-box;transform-origin:100px 100px}
+.ph-b{animation:ph-pop 7s ease-out infinite;transform-box:fill-box;opacity:0}
+.ph-l{transform-origin:left bottom}
+.ph-r{transform-origin:right bottom}
+.ph-b1{animation-delay:0s}.ph-b2{animation-delay:.9s}.ph-b3{animation-delay:1.8s}
+.ph-typing{animation:ph-type 7s ease-out infinite;transform-box:fill-box;transform-origin:left bottom;opacity:0}
+.ph-dot{animation:ph-bounce .9s ease-in-out infinite}
+@keyframes ph-float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(-1deg)}}
+@keyframes ph-pop{0%{opacity:0;transform:scale(0)}5%{opacity:1;transform:scale(1.12)}8%,82%{opacity:1;transform:scale(1)}90%,100%{opacity:0;transform:scale(1)}}
+@keyframes ph-type{0%,40%{opacity:0;transform:scale(0)}45%{opacity:1;transform:scale(1.1)}48%,82%{opacity:1;transform:scale(1)}90%,100%{opacity:0}}
+@keyframes ph-bounce{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(-4px);opacity:1}}
+</style>
+<ellipse cx="100" cy="188" rx="50" ry="6" fill="#000" opacity=".3"/>
+<g class="ph-all">
+  <rect x="52" y="12" width="96" height="172" rx="18" fill="#0e1a33" stroke="#faf4e6" stroke-width="5"/>
+  <rect x="60" y="30" width="80" height="136" rx="6" fill="#1e3354"/>
+  <rect x="86" y="18" width="28" height="6" rx="3" fill="#faf4e6" opacity=".8"/>
+  <rect x="88" y="172" width="24" height="4" rx="2" fill="#faf4e6" opacity=".6"/>
+  <g class="ph-b ph-l ph-b1">
+    <path d="M66 40h46a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H72l-6 6z" fill="#50c8be"/>
+    <rect x="72" y="47" width="36" height="4" rx="2" fill="#0e1a33" opacity=".7"/>
+    <rect x="72" y="55" width="24" height="4" rx="2" fill="#0e1a33" opacity=".7"/>
+  </g>
+  <g class="ph-b ph-r ph-b2">
+    <path d="M134 80H90a6 6 0 0 0-6 6v14a6 6 0 0 0 6 6h38l6 6z" fill="#ffc45c"/>
+    <rect x="92" y="87" width="34" height="4" rx="2" fill="#0e1a33" opacity=".7"/>
+    <rect x="102" y="95" width="24" height="4" rx="2" fill="#0e1a33" opacity=".7"/>
+  </g>
+  <g class="ph-b ph-l ph-b3">
+    <path d="M66 120h40a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H72l-6 6z" fill="#ff7848"/>
+    <rect x="72" y="128" width="30" height="4" rx="2" fill="#0e1a33" opacity=".7"/>
+  </g>
+  <g class="ph-typing">
+    <rect x="66" y="146" width="36" height="16" rx="8" fill="#faf4e6"/>
+    <circle class="ph-dot" cx="76" cy="154" r="3" fill="#2e4668"/>
+    <circle class="ph-dot" cx="84" cy="154" r="3" fill="#2e4668" style="animation-delay:.15s"/>
+    <circle class="ph-dot" cx="92" cy="154" r="3" fill="#2e4668" style="animation-delay:.3s"/>
+  </g>
+</g>
+</svg>

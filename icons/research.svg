@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Research">
+<style>
+.rs-doc{animation:rs-float 4s ease-in-out infinite}
+.rs-hl{animation:rs-hl 6s ease-in-out infinite;transform-box:fill-box;transform-origin:left center}
+.rs-glass{animation:rs-sweep 6s ease-in-out infinite}
+@keyframes rs-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes rs-hl{0%,8%{transform:scaleX(0);opacity:0}22%,80%{transform:scaleX(1);opacity:.55}92%,100%{transform:scaleX(0);opacity:0}}
+@keyframes rs-sweep{0%{transform:translate(0,0)}20%{transform:translate(52px,0)}35%{transform:translate(0,28px)}52%{transform:translate(52px,28px)}68%{transform:translate(4px,58px)}84%{transform:translate(48px,58px)}100%{transform:translate(0,0)}}
+</style>
+<ellipse cx="100" cy="186" rx="62" ry="6" fill="#000" opacity=".3"/>
+<g class="rs-doc">
+  <path d="M42 22h86l30 30v124a6 6 0 0 1-6 6H42a6 6 0 0 1-6-6V28a6 6 0 0 1 6-6z" fill="#faf4e6"/>
+  <path d="M128 22v24a6 6 0 0 0 6 6h24z" fill="#e6dcc6"/>
+  <rect x="50" y="36" width="50" height="8" rx="4" fill="#ff7848"/>
+  <rect class="rs-hl" x="48" y="58" width="96" height="12" rx="3" fill="#ffc45c"/>
+  <rect class="rs-hl" x="48" y="86" width="80" height="12" rx="3" fill="#50c8be" style="animation-delay:1s"/>
+  <rect class="rs-hl" x="48" y="116" width="90" height="12" rx="3" fill="#ffc45c" style="animation-delay:2s"/>
+  <g fill="#2e4668">
+    <rect x="52" y="62" width="88" height="4" rx="2"/>
+    <rect x="52" y="76" width="70" height="4" rx="2"/>
+    <rect x="52" y="90" width="76" height="4" rx="2"/>
+    <rect x="52" y="104" width="84" height="4" rx="2"/>
+    <rect x="52" y="120" width="82" height="4" rx="2"/>
+    <rect x="52" y="134" width="60" height="4" rx="2"/>
+    <rect x="52" y="148" width="78" height="4" rx="2"/>
+    <rect x="52" y="162" width="46" height="4" rx="2"/>
+  </g>
+</g>
+<g class="rs-glass">
+  <line x1="94" y1="104" x2="122" y2="132" stroke="#ff7848" stroke-width="13" stroke-linecap="round"/>
+  <line x1="94" y1="104" x2="102" y2="112" stroke="#c98f2e" stroke-width="13"/>
+  <circle cx="72" cy="82" r="30" fill="#50c8be" fill-opacity=".22" stroke="#0e1a33" stroke-width="12"/>
+  <circle cx="72" cy="82" r="30" fill="none" stroke="#50c8be" stroke-width="7"/>
+  <path d="M56 70a20 20 0 0 1 14-9" fill="none" stroke="#faf4e6" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+</g>
+</svg>

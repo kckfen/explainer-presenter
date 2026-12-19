@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" class="ico" role="img" aria-label="Mail">
+<style>
+.ml-all{animation:ml-float 4s ease-in-out infinite}
+.ml-flapF{animation:ml-flapF 6s ease-in-out infinite;transform-box:view-box;transform-origin:100px 78px}
+.ml-flapB{animation:ml-flapB 6s ease-in-out infinite;transform-box:view-box;transform-origin:100px 78px}
+.ml-letter{animation:ml-letter 6s ease-in-out infinite}
+.ml-spark{animation:ml-spark 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes ml-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes ml-flapF{0%,14%{transform:scaleY(1)}24%,86%{transform:scaleY(0)}96%,100%{transform:scaleY(1)}}
+@keyframes ml-flapB{0%,24%{transform:scaleY(0)}34%,78%{transform:scaleY(1)}86%,100%{transform:scaleY(0)}}
+@keyframes ml-letter{0%,32%{transform:translateY(0)}52%,68%{transform:translateY(-58px)}82%,100%{transform:translateY(0)}}
+@keyframes ml-spark{0%,50%{transform:scale(0);opacity:0}58%{transform:scale(1.2);opacity:1}68%,100%{transform:scale(0);opacity:0}}
+</style>
+<ellipse cx="100" cy="184" rx="70" ry="6" fill="#000" opacity=".3"/>
+<g class="ml-all">
+  <rect x="28" y="78" width="144" height="92" rx="8" fill="#1e3354"/>
+  <path class="ml-flapB" d="M28 78L100 28L172 78z" fill="#2e4668" stroke="#ffc45c" stroke-width="3" stroke-linejoin="round"/>
+  <g class="ml-letter">
+    <rect x="42" y="86" width="116" height="78" rx="4" fill="#faf4e6"/>
+    <rect x="54" y="98" width="40" height="7" rx="3.5" fill="#ff7848"/>
+    <rect x="54" y="112" width="92" height="5" rx="2.5" fill="#2e4668"/>
+    <rect x="54" y="123" width="80" height="5" rx="2.5" fill="#2e4668"/>
+    <rect x="54" y="134" width="86" height="5" rx="2.5" fill="#50c8be"/>
+  </g>
+  <path d="M28 86l72 46 72-46v76a8 8 0 0 1-8 8H36a8 8 0 0 1-8-8z" fill="#ffc45c"/>
+  <path d="M28 170l60-48M172 170l-60-48" stroke="#c98f2e" stroke-width="3" stroke-linecap="round"/>
+  <path class="ml-flapF" d="M28 80Q28 78 30 78H170Q172 78 172 80L100 130z" fill="#ffd98f" stroke="#c98f2e" stroke-width="2" stroke-linejoin="round"/>
+  <circle class="ml-spark" cx="160" cy="34" r="6" fill="#50c8be"/>
+  <circle class="ml-spark" cx="40" cy="44" r="4" fill="#ff7848" style="animation-delay:.2s"/>
+  <circle class="ml-spark" cx="150" cy="58" r="3" fill="#faf4e6" style="animation-delay:.35s"/>
+</g>
+</svg>
