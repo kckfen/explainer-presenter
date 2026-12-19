@@ -95,7 +95,7 @@ downloads with their own licenses.
 
 ## Example
 
-![Snapshot of the rendered tDCS presenter video, scene 2: a bespoke animated current-flow graphic](docs/snapshot-tdcs.jpg)
+![Snapshot of the rendered tDCS presenter video, scene 2: a bespoke animated current-flow graphic](docs/snapshot-tdcs-all-bullets.jpg)
 
 `examples/tdcs/` is a real run: a Malaysian Ministry of Health technology
 review, *Transcranial Direct Current Stimulation (tDCS) for Depression and
