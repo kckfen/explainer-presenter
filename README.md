@@ -48,6 +48,26 @@ every line of narration through a small regex normaliser first, turning
 `02/2024` into "February 2024" and `17/07/2024` into "17 July 2024", before
 it ever reaches the voice engine.
 
+### Background music: local YuE2, instrumental
+
+The background bed is generated locally with **YuE2** (an open music model
+that runs on your own machine, no cloud call), through Autumn's `songs.py`
+with `instrumental=True`, so there are no vocals and no lyrics. It's a
+quiet, under-the-narration bed, not a feature track.
+
+```
+songs.py create "Title" "" "style tags, e.g. calm ambient piano, soft pads" --instrumental
+```
+
+The resulting `song_yue.mp3` is then passed to `build.py` with `--music`.
+`build.py` fades it in and out, ducks it under the voice, and loudness-
+normalises the mix. Music is optional: leave `--music` out for a voice-only
+video.
+
+`songs.py` and the YuE2 model weights are part of Autumn's own setup and are
+not in this repo. If you want a bed without that setup, pass any royalty-free
+instrumental track with `--music` instead.
+
 ## `build.py`
 
 ```
